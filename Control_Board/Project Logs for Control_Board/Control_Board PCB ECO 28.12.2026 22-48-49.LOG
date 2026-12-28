@@ -1,0 +1,33 @@
+Removed Pin From Net: NetName=ENC_B Pin=R1-1
+Removed Pin From Net: NetName=ENC_A Pin=R2-1
+Removed Pin From Net: NetName=ENC_BTN Pin=R3-1
+Removed Pin From Net: NetName=NetC10_2 Pin=R10-2
+Removed Member From Class: ClassName=U_STM32G4_mcu Member=R10
+Change Component Comment : Designator=R3 Old Comment=47k New Comment=10k
+Change Component Comment : Designator=R6 Old Comment=47k New Comment=10k
+Change Component Comment : Designator=R12 Old Comment=47k New Comment=330R
+Change component parameters: Designator = "R13" ("R13"); Footprint = "RESISTOR_0603"; UniqueID = "\ZTKYDJYU\TTHWMXQG" ("\ZTKYDJYU\TTHWMXQG")
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "0,1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R14" ("R14"); Footprint = "RESISTOR_0603"; UniqueID = "\ZTKYDJYU\MAKKVTSL" ("\ZTKYDJYU\MAKKVTSL")
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "0,1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC10_2 Pin=J1-4
+Added Pin To Net: NetName=NetC10_2 Pin=U1-7
+Change Net Name : Old Net Name=NetC10_2 New Net Name=NRST
+Added Pin To Net: NetName=NetR1_1 Pin=R1-1
+Added Pin To Net: NetName=NetR1_1 Pin=R4-2
+Added Pin To Net: NetName=NetR1_1 Pin=S1-B
+Added Net: Name=NetR1_1
+Added Pin To Net: NetName=NetR2_1 Pin=R2-1
+Added Pin To Net: NetName=NetR2_1 Pin=R5-1
+Added Pin To Net: NetName=NetR2_1 Pin=S1-A
+Added Net: Name=NetR2_1
+Added Pin To Net: NetName=NetR3_1 Pin=R3-1
+Added Pin To Net: NetName=NetR3_1 Pin=R6-1
+Added Pin To Net: NetName=NetR3_1 Pin=S1-2
+Added Net: Name=NetR3_1
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2
+Added Rule: Name=Schematic Supply Nets_3
